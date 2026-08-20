@@ -1,0 +1,6 @@
+*.mp4
+*.task
+test_portrait.jpg
+__pycache__/
+*.pyc
+.venv/
